@@ -123,5 +123,104 @@
             "decision": "no_tool_needed",
             "message": "An Intelligent Maintenance Agent (IMA) is a type of artificial intelligence (AI) system designed to support and automate maintenance tasks in industrial settings. It is a software-based system that uses machine learning algorithms and data analytics to predict and prevent equipment failures, optimize maintenance schedules, and improve overall equipment effectiveness.\n\nAn IMA typically consists of several components, including:\n\n1. Data collection: Gathering data from sensors, machines, and other sources to monitor equipment performance and detect potential issues.\n2. Pattern recognition: Analyzing the collected data to identify patterns and anomalies that may indicate equipment failure or maintenance needs.\n3. Predictive modeling: Using machine learning algorithms to build predictive models that forecast equipment failure or maintenance needs based on historical data and real-time sensor data.\n4. Decision support: Providing maintenance personnel with real-time recommendations and guidance on maintenance actions to take, such as scheduling repairs or performing routine maintenance tasks.\n5. Automation: Automating routine maintenance tasks, such as scheduling maintenance work orders or sending notifications to maintenance personnel.\n\nThe benefits of an IMA include:\n\n* Improved equipment reliability and uptime\n* Reduced maintenance costs and downtime\n* Increased safety and reduced risk of accidents\n* Enhanced maintenance efficiency and productivity\n* Better decision-making and predictive maintenance capabilities\n\nOverall, an Intelligent Maintenance Agent is a powerful tool that can help industrial organizations optimize their maintenance operations and improve overall equipment effectiveness."
         }
+    },
+    {
+        "timestamp": "2026-12-24T09:51:21.342974+00:00",
+        "user_query": "Calculate downtime cost for 5 hours at 2000 rupees per hour",
+        "model_decision": "calculate_downtime",
+        "tool_arguments": {
+            "hours": "5",
+            "cost_per_hour": "2000"
+        },
+        "validation_status": "passed",
+        "execution_status": "completed",
+        "final_response": {
+            "success": true,
+            "tool": "calculate_downtime",
+            "tool_arguments": {
+                "hours": "5",
+                "cost_per_hour": "2000"
+            },
+            "tool_result": {
+                "success": true,
+                "tool": "calculate_downtime",
+                "result": {
+                    "tool": "calculate_downtime",
+                    "hours": 5.0,
+                    "cost_per_hour": 2000.0,
+                    "total_downtime_cost": 10000.0
+                }
+            },
+            "message": "The calculated downtime cost is 10,000 rupees for 5 hours of downtime, given a cost of 2000 rupees per hour."
+        }
+    },
+    {
+        "timestamp": "2026-12-24T09:52:07.914583+00:00",
+        "user_query": "Estimate repair cost with 5000 rupees for parts and 3000 rupees for labor",
+        "model_decision": "estimate_repair_cost",
+        "tool_arguments": {
+            "parts_cost": 5000,
+            "labor_cost": 3000
+        },
+        "validation_status": "passed",
+        "execution_status": "completed",
+        "final_response": {
+            "success": true,
+            "tool": "estimate_repair_cost",
+            "tool_arguments": {
+                "parts_cost": 5000,
+                "labor_cost": 3000
+            },
+            "tool_result": {
+                "success": true,
+                "tool": "estimate_repair_cost",
+                "result": {
+                    "tool": "estimate_repair_cost",
+                    "parts_cost": 5000.0,
+                    "labor_cost": 3000.0,
+                    "total_repair_cost": 8000.0
+                }
+            },
+            "message": "The estimated repair cost is 8000 rupees, broken down into:\n\n- Parts cost: 5000 rupees\n- Labor cost: 3000 rupees\n- Total repair cost: 8000 rupees"
+        }
+    },
+    {
+        "timestamp": "2026-12-24T09:52:44.447031+00:00",
+        "user_query": "Summarize this maintenance report: The conveyor motor overheated. The cooling fan was replaced. The motor returned to normal temperature.",
+        "model_decision": "generate_summary",
+        "tool_arguments": {
+            "report_text": "The conveyor motor overheated. The cooling fan was replaced. The motor returned to normal temperature."
+        },
+        "validation_status": "passed",
+        "execution_status": "completed",
+        "final_response": {
+            "success": true,
+            "tool": "generate_summary",
+            "tool_arguments": {
+                "report_text": "The conveyor motor overheated. The cooling fan was replaced. The motor returned to normal temperature."
+            },
+            "tool_result": {
+                "success": true,
+                "tool": "generate_summary",
+                "result": {
+                    "tool": "generate_summary",
+                    "summary": "The conveyor motor overheated. The cooling fan was replaced. The motor returned to normal temperature."
+                }
+            },
+            "message": "The maintenance report indicates that the conveyor motor overheated, but after replacing the cooling fan, the motor returned to normal temperature."
+        }
+    },
+    {
+        "timestamp": "2026-12-24T09:53:47.608806+00:00",
+        "user_query": "What is an intelligent maintenance agent?",
+        "model_decision": "no_tool_needed",
+        "tool_arguments": null,
+        "validation_status": "not_required",
+        "execution_status": "not_executed",
+        "final_response": {
+            "success": true,
+            "decision": "no_tool_needed",
+            "message": "An Intelligent Maintenance Agent (IMA) is a type of artificial intelligence (AI) system designed to support and automate maintenance tasks in industrial settings. It is a software-based system that uses machine learning algorithms and data analytics to predict and prevent equipment failures, optimize maintenance schedules, and improve overall equipment effectiveness.\n\nAn IMA typically consists of several components, including:\n\n1. Data collection: Gathering data from sensors, machines, and other sources to monitor equipment performance and detect potential issues.\n2. Pattern recognition: Analyzing the collected data to identify patterns and anomalies that may indicate equipment failure or maintenance needs.\n3. Predictive modeling: Using machine learning algorithms to build predictive models that forecast equipment failure or maintenance needs based on historical data and real-time sensor data.\n4. Decision support: Providing maintenance personnel with real-time recommendations and guidance on maintenance actions to take, such as scheduling repairs or performing routine maintenance tasks.\n5. Automation: Automating routine maintenance tasks, such as scheduling maintenance work orders or sending notifications to maintenance personnel.\n\nThe benefits of an IMA include:\n\n* Improved equipment reliability and uptime\n* Reduced maintenance costs and downtime\n* Increased safety and reduced risk of accidents\n* Enhanced maintenance efficiency and productivity\n* Better decision-making and predictive maintenance capabilities\n\nOverall, an Intelligent Maintenance Agent is a powerful tool that can help industrial organizations optimize their maintenance operations and improve overall equipment effectiveness."
+        }
     }
 ]
