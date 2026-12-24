@@ -1,0 +1,19 @@
+{
+    "success": true,
+    "tool": "calculate_downtime",
+    "tool_arguments": {
+        "hours": 5,
+        "cost_per_hour": 2000
+    },
+    "tool_result": {
+        "success": true,
+        "tool": "calculate_downtime",
+        "result": {
+            "tool": "calculate_downtime",
+            "hours": 5.0,
+            "cost_per_hour": 2000.0,
+            "total_downtime_cost": 10000.0
+        }
+    },
+    "message": "The calculated downtime cost is 10,000 rupees for 5 hours of downtime, given a cost of 2000 rupees per hour."
+}
